@@ -38,6 +38,9 @@ links the pull request.
   `make test-all` is gone; `scripts/release.sh` runs `make check test`.
   No API change.
   ([#24](https://github.com/evcorehq/ocpp201types/pull/24))
+- `scripts/annotate-go-diagnostics.sh` also works with bash 3.2, the version of
+  macOS. Its tests failed there, so `scripts/release.sh` stopped before the tag.
+  ([#27](https://github.com/evcorehq/ocpp201types/pull/27))
 
 ## [1.2.0] - 2026-12-20
 
