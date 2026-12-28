@@ -17,6 +17,8 @@ links the pull request.
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-28
+
 ### Documentation
 
 - The package has a runnable example of its whole pattern, and its overview
@@ -202,7 +204,8 @@ check every constructor that reads text or a number.
   changelog and the package overview in doc.go
   ([#4](https://github.com/evcorehq/ocpp201types/pull/4)).
 
-[Unreleased]: https://github.com/evcorehq/ocpp201types/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/evcorehq/ocpp201types/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/evcorehq/ocpp201types/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/evcorehq/ocpp201types/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/evcorehq/ocpp201types/releases/tag/v1.1.0
 [1.0.0]: https://github.com/evcorehq/ocpp201types/releases/tag/v1.0.0
