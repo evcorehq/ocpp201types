@@ -25,6 +25,13 @@ links the pull request.
 
 ### Build System
 
+- CI keeps the Go modules and the compiled code between runs, and skips its jobs
+  on `main` when a pull request passed with the same files.
+- `govulncheck` runs in the Test job of a pull request. The Security workflow
+  runs every Sunday only.
+- `make test-fuzz` runs part `FUZZ_SHARD` of `FUZZ_SHARDS` of the fuzz targets.
+  The Full tests workflow shares them between three runners.
+- `scripts/release.sh` does not fuzz again: Full tests did it for the same files.
 - `scripts/release.sh` stops when the Full tests workflow did not pass for the
   files that it releases.
 - The workflow Weekly is now Full tests, and Weekly Security is now Security.
