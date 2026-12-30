@@ -17,11 +17,25 @@ links the pull request.
 
 ## [Unreleased]
 
+### Bug Fixes
+
+- `String()` of `SetVariableDataType` and `GetVariableResultType` hides the
+  `attributeValue` of a variable that holds a password, a PIN or a key, such as
+  `BasicAuthPassword`. `String()` of `LogParametersType` and `FirmwareType`
+  hides the user name and the password of the URL (N01.FR.17).
+
 ### Documentation
 
 - `CONTRIBUTING.md` says when the module path needs the major version, such as
   `/v2`.
   ([#39](https://github.com/evcorehq/ocpp201types/pull/39))
+
+### Tests
+
+- A test checks that each class copies its pointers and lists, in the
+  constructor and in the accessors.
+- A test checks that the name of each enumeration constant matches its value, so
+  two swapped values fail.
 
 ### Build System
 
