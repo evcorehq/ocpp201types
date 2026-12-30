@@ -23,6 +23,7 @@ links the pull request.
   `attributeValue` of a variable that holds a password, a PIN or a key, such as
   `BasicAuthPassword`. `String()` of `LogParametersType` and `FirmwareType`
   hides the user name and the password of the URL (N01.FR.17).
+  ([#42](https://github.com/evcorehq/ocpp201types/pull/42))
 
 ### Documentation
 
@@ -34,8 +35,10 @@ links the pull request.
 
 - A test checks that each class copies its pointers and lists, in the
   constructor and in the accessors.
+  ([#42](https://github.com/evcorehq/ocpp201types/pull/42))
 - A test checks that the name of each enumeration constant matches its value, so
   two swapped values fail.
+  ([#42](https://github.com/evcorehq/ocpp201types/pull/42))
 
 ### Build System
 
