@@ -67,6 +67,8 @@ links the pull request.
   CI handle a base without a `go.mod`, a long list of commits and a file name
   with a comma.
   ([#39](https://github.com/evcorehq/ocpp201types/pull/39))
+- `make test-fuzz` runs each target for a number of inputs, not for a time. With
+  a time, Go can fail when no input failed.
 
 ## [1.2.1] - 2026-12-28
 
