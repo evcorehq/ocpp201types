@@ -24,6 +24,10 @@ links the pull request.
   `BasicAuthPassword`. `String()` of `LogParametersType` and `FirmwareType`
   hides the user name and the password of the URL (N01.FR.17).
   ([#42](https://github.com/evcorehq/ocpp201types/pull/42))
+- `NewDateTime` accepts a leap second, such as `2016-12-31T23:59:60Z`, which RFC
+  3339 section 5.7 allows at the end of a month in UTC. It was refused as a
+  package limit. `String` keeps second 60. `Value` returns the next second,
+  because `time.Time` has no second 60.
 
 ### Documentation
 
