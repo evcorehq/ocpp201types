@@ -28,6 +28,7 @@ links the pull request.
   3339 section 5.7 allows at the end of a month in UTC. It was refused as a
   package limit. `String` keeps second 60. `Value` returns the next second,
   because `time.Time` has no second 60.
+  ([#44](https://github.com/evcorehq/ocpp201types/pull/44))
 
 ### Documentation
 
