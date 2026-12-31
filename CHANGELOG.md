@@ -22,9 +22,11 @@ links the pull request.
 - `DateTime.Value` returns the start of the next second for a leap second with a
   fraction. `23:59:60.9Z` gave `00:00:00.9Z`, which comes after `00:00:00.5Z` of
   the next day, so code that compares two times could drop the newer one.
+  ([#48](https://github.com/evcorehq/ocpp201types/pull/48))
 - `String()` of `EventDataType` hides the `actualValue` of a variable that holds
   a password, a PIN or a key, such as `BasicAuthPassword`. The variable is
   WriteOnly, so a station should never report its value.
+  ([#48](https://github.com/evcorehq/ocpp201types/pull/48))
 
 ## [1.2.2] - 2026-12-31
 
