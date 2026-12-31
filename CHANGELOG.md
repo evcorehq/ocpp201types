@@ -17,6 +17,8 @@ links the pull request.
 
 ## [Unreleased]
 
+## [1.2.3] - 2027-01-01
+
 ### Bug Fixes
 
 - `DateTime.Value` returns the start of the next second for a leap second with a
@@ -280,7 +282,8 @@ check every constructor that reads text or a number.
   changelog and the package overview in doc.go
   ([#4](https://github.com/evcorehq/ocpp201types/pull/4)).
 
-[Unreleased]: https://github.com/evcorehq/ocpp201types/compare/v1.2.2...HEAD
+[Unreleased]: https://github.com/evcorehq/ocpp201types/compare/v1.2.3...HEAD
+[1.2.3]: https://github.com/evcorehq/ocpp201types/compare/v1.2.2...v1.2.3
 [1.2.2]: https://github.com/evcorehq/ocpp201types/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/evcorehq/ocpp201types/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/evcorehq/ocpp201types/compare/v1.1.0...v1.2.0
