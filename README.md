@@ -269,10 +269,10 @@ currently not a valid value for OCPP 2.0".
 
 `String()` hides the values of passwords, PINs and keys (`apnPassword`,
 `simPin`, the `password` and `key` of `VPNType`). It also hides the
-`attributeValue` of a variable that holds one, such as `BasicAuthPassword`,
-and the user name and password in the URL of a `FirmwareType` or a
-`LogParametersType`. So debugging output does not leak them. The accessors
-return them.
+`attributeValue` and the `actualValue` of a variable that holds one, such as
+`BasicAuthPassword`, and the user name and password in the URL of a
+`FirmwareType` or a `LogParametersType`. So debugging output does not leak
+them. The accessors return them.
 
 ### Enumerations (Part 2, Enumerations)
 
