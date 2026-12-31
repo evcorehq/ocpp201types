@@ -50,6 +50,7 @@ links the pull request.
 - Each pull request runs the strictness suite of `ocpp-conformance`: rules of the
   OCPP spec against the real engine, built with the change. `AGENTS.md` says what
   to do when a rule fails.
+  ([#46](https://github.com/evcorehq/ocpp201types/pull/46))
 - CI keeps the Go modules and the compiled code between runs, and skips its jobs
   on `main` when a pull request passed with the same files.
 - `govulncheck` runs in the Test job of a pull request. The Security workflow
