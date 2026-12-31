@@ -17,6 +17,8 @@ links the pull request.
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-31
+
 ### Bug Fixes
 
 - `String()` of `SetVariableDataType` and `GetVariableResultType` hides the
@@ -267,7 +269,8 @@ check every constructor that reads text or a number.
   changelog and the package overview in doc.go
   ([#4](https://github.com/evcorehq/ocpp201types/pull/4)).
 
-[Unreleased]: https://github.com/evcorehq/ocpp201types/compare/v1.2.1...HEAD
+[Unreleased]: https://github.com/evcorehq/ocpp201types/compare/v1.2.2...HEAD
+[1.2.2]: https://github.com/evcorehq/ocpp201types/compare/v1.2.1...v1.2.2
 [1.2.1]: https://github.com/evcorehq/ocpp201types/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/evcorehq/ocpp201types/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/evcorehq/ocpp201types/releases/tag/v1.1.0
